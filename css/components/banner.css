@@ -1,0 +1,8 @@
+.banner{
+	background-image: linear-gradient(-225deg, rgba(0, 0, 0, 0.8) 0%, rgba(200, 200, 200, 0.3) 50%), url(../../images/vetements.png) ;
+	background-size: cover;
+	height: 380px;
+	background-position: center;
+	color: white ;
+
+}

@@ -1,0 +1,27 @@
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+h1, h2, h3{
+	text-align: center;
+	font-family: Merriweather;
+	color: #091413;
+}
+
+h1{
+	font-size: 40px;
+	margin-top: 40px;
+	margin-bottom: 40px;
+}
+h2{
+	font-size: 25px;
+}
+h3{
+	font-size: 20px;
+}
+
+a{
+	text-decoration: none;
+}
